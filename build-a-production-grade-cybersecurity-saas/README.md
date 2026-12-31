@@ -1,6 +1,6 @@
 # Cyber Risk Radar
 
-Production-grade cybersecurity SaaS scaffold for SMEs that need continuous cyber risk monitoring, posture assessment, remediation guidance, and PDF reporting.
+A cybersecurity SaaS **scaffold** (portfolio/learning project, work in progress) for SMEs that need continuous cyber risk monitoring, posture assessment, remediation guidance, and PDF reporting. It is not a deployed or production-hardened service.
 
 ## Project Structure
 
